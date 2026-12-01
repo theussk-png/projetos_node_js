@@ -38,7 +38,8 @@ const consultarCep = async (req, res) => {
         console.error(erro);
 
         res.status(500).json({
-            mensagem: "Erro ao consultar CEP."
+            mensagem: "Erro ao consultar CEP.",
+            erro: erro.message
         });
 
     }

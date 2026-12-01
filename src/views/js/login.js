@@ -49,7 +49,7 @@ formLogin.addEventListener("submit", async (event) => {
         );
 
         window.location.href =
-            "/controle-usuarios.html";
+            "controle-usuarios.html";
 
     } catch (erro) {
 
